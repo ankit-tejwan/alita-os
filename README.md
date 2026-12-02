@@ -14,7 +14,7 @@
 
 <br/>
 
-> 💡 **Zero Organization Data • Zero Telemetry • Zero Lag • Ready for GPIO (Analog & Digital), Arduino, MQTT & PLC!**
+> 💡**Zero Organization Data • Zero Telemetry • Zero Lag • Ready for GPIO (Analog & Digital), Arduino, MQTT & PLC!**
 
 </div>
 
